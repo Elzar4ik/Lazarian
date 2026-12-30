@@ -14,6 +14,31 @@
 
 </div>
 
+## Інтерфейс
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <strong>Панель керування ПК</strong><br>
+      <img src="docs/images/01-desktop-ui.png" width="540" alt="Панель Lazarian з режимами AUTO, STOP і чотирма слотами операторів">
+    </td>
+    <td align="center" valign="top">
+      <strong>Мобільний пульт PWA v15</strong><br>
+      <img src="docs/images/02-pwa-mobile.png" width="200" alt="Прев’ю мобільного пульта зі слотами, STOP і керуванням моніторами DDC/CI">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>Налаштування та параметри безпеки</strong><br>
+  <img src="docs/images/03-settings-behavior.png" width="540" alt="Налаштування Lazarian: політика запуску, пауза власника та стандартні привілеї"><br>
+  <em>Поведінка пульта, таймери паузи та стандартні привілеї під контролем власника.</em>
+</p>
+
+> **Примітка:** це безпечні офлайн-прев’ю інтерфейсу з демонстраційним станом. Мобільний кадр поєднує елементи вкладок керування й дій. Реальні URL, ключі, QR-коди та персональні дані не відображаються.
+
+---
+
 ## Що таке Lazarian?
 
 Lazarian — система керування Windows-ПК кількома ШІ через Model Context Protocol (MCP). Створена для власної робочої станції: ChatGPT, Claude, Google Gemini та інші авторизовані агенти допомагають виконувати звичайні завдання під наглядом окремої служби безпеки.

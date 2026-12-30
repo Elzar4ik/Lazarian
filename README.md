@@ -14,6 +14,31 @@
 
 </div>
 
+## Interface
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <strong>Desktop Control Panel</strong><br>
+      <img src="docs/images/01-desktop-ui.png" width="540" alt="Lazarian desktop control panel showing AUTO, STOP and four operator slots">
+    </td>
+    <td align="center" valign="top">
+      <strong>Mobile PWA v15</strong><br>
+      <img src="docs/images/02-pwa-mobile.png" width="200" alt="Mobile PWA preview with operator slots, STOP and DDC/CI monitor control">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>Settings &amp; Security Defaults</strong><br>
+  <img src="docs/images/03-settings-behavior.png" width="540" alt="Lazarian settings showing boot policy, owner pause and standard privileges"><br>
+  <em>Owner-controlled behavior, pause timing and standard privileges.</em>
+</p>
+
+> **Note:** These are safe offline interface previews using illustrative state. The mobile preview combines controls from the Control and Actions views. No real URLs, keys, QR codes, or personal data are displayed.
+
+---
+
 ## What is Lazarian?
 
 Lazarian is a multi-AI Windows desktop-control system using Model Context Protocol (MCP). It was designed for the owner's own workstation, allowing ChatGPT, Claude, Google Gemini and other authorized agents to assist with ordinary desktop work under a separate security authority.
